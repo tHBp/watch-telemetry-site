@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Watch Telemetry</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Watch Telemetry</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Watch Telemetry (<code>com.ramnik.watchtelemetry</code>) · Effective date: December 25, 2026</p>
+
+    <section>
+      <h2>1. Summary</h2>
+      <p>
+        Watch Telemetry is a self-hosted, on-device biometric telemetry app for personal use.
+        The developer does <strong>not</strong> operate any backend server, collect analytics, serve advertisements,
+        or sell, rent, or share your personal or health data with third parties.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>Watch Telemetry collects and stores the following data strictly in private app storage on your Android phone (<code>watch_telemetry_local.db</code>):</p>
+      <ul>
+        <li><strong>Watch sensor telemetry:</strong> Heart rate, inter-beat intervals (IBIs/HRV), skin and ambient temperature, accelerometer motion, device battery/charging state, and optional PPG bursts sent from your paired Galaxy Watch over Bluetooth.</li>
+        <li><strong>Optional health integrations:</strong> Sleep sessions and related health records from Samsung Health or Health Connect, only if you explicitly enable and grant permission for those integrations.</li>
+        <li><strong>App preferences:</strong> Local configuration such as units, alert toggles, watch sensor settings, and optional profile metadata.</li>
+      </ul>
+      <p>
+        All metrics—including sleep summaries, HRV, resting heart rate, recovery, strain, stress, and trends—are
+        computed locally on your phone.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Google Drive Backup &amp; Google User Data</h2>
+      <p>
+        Google Drive backup is optional and disabled until you explicitly tap <strong>Connect</strong>.
+        If you enable it, the app requests only:
+      </p>
+      <ul>
+        <li><strong>Scope:</strong> <code>https://www.googleapis.com/auth/drive.file</code> (per-file access limited strictly to files and folders created by Watch Telemetry).</li>
+        <li><strong>Account email:</strong> Stored locally solely to display your connection status in the Device tab and pin silent OAuth token refresh via Google Play Services (<code>AuthorizationClient</code>).</li>
+      </ul>
+      <p>
+        When enabled, Watch Telemetry creates a <strong>Watch Telemetry Backups</strong> folder in your own Google Drive,
+        uploads compressed snapshots of <code>watch_telemetry_local.db</code>, maintains up to 7 daily and 4 weekly rolling backups,
+        and lets you list and download those backups when restoring.
+      </p>
+      <ul>
+        <li>The app never reads, modifies, or deletes any other files in your Google Drive.</li>
+        <li>The app never transmits Google user data to developer servers or third parties.</li>
+        <li>The app never uses Google user data for advertising, profiling, or training AI/ML models.</li>
+      </ul>
+      <p class="notice">
+        Watch Telemetry's use and transfer of information received from Google APIs to any other app will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Local device data:</strong> Retained on your phone until you clear the app's storage, restore over it from a backup, or uninstall the app.</li>
+        <li><strong>Google Drive backups:</strong> Retained in your personal Google Drive under <strong>Watch Telemetry Backups</strong> until pruned by the rolling 7-daily / 4-weekly retention policy or deleted directly by you in Google Drive.</li>
+        <li><strong>Revoking Google Drive access:</strong> Disconnect anytime inside the app (<strong>Device → Google Drive backup → Disconnect</strong>) or revoke permissions directly at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Security</h2>
+      <p>
+        All communication with the Google Drive API uses HTTPS/TLS. OAuth consent, token storage, and token refresh
+        are handled directly by Google Play Services (<code>AuthorizationClient</code>)—Watch Telemetry does not store
+        OAuth client secrets or long-lived refresh tokens. Backups stored in your Google Drive are protected by your
+        Google account security controls.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or Watch Telemetry, contact:
+        <a href="mailto:thehalfbloodprince.github@gmail.com">thehalfbloodprince.github@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Watch Telemetry · <code>com.ramnik.watchtelemetry</code></p>
+    <p><a href="index.html">Home</a></p>
+  </footer>
+</body>
+</html>

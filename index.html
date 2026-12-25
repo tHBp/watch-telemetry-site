@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Watch Telemetry</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Watch Telemetry</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Watch Telemetry</h1>
+    <p class="subtitle">Self-hosted personal biometric telemetry for Samsung Galaxy Watch 7 and Android phones (<code>com.ramnik.watchtelemetry</code>).</p>
+
+    <section>
+      <h2>Overview</h2>
+      <p>
+        Watch Telemetry is a private, on-device health telemetry companion app for Wear OS and Android.
+        The watch app streams sensor readings—heart rate, inter-beat intervals (IBIs), skin and ambient temperature,
+        motion, and optional PPG bursts—over Bluetooth using the Wearable Data Layer directly to your paired Android phone.
+      </p>
+      <p>
+        There are no developer-operated servers. All telemetry is stored locally on your phone in a private SQLite database,
+        and all analytics are computed on-device.
+      </p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <ul>
+        <li><strong>On-device analytics:</strong> Sleep staging summaries, HRV (RMSSD), resting heart rate, respiratory rate, recovery, strain, stress, and multi-day trends computed locally in Kotlin.</li>
+        <li><strong>Optional platform integrations:</strong> Read sleep and health data from Samsung Health or Health Connect when you explicitly grant permission.</li>
+        <li><strong>Manual exports:</strong> Export your local SQLite database or a diagnostic JSON snapshot through the standard Android share sheet.</li>
+        <li><strong>Optional Google Drive backup &amp; restore:</strong> Automatically back up your local database to a visible folder in your own Google Drive and restore it on a new or reset phone.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Google Drive Backup</h2>
+      <p>
+        When you choose to connect Google Drive, Watch Telemetry requests only the non-sensitive
+        <code>https://www.googleapis.com/auth/drive.file</code> scope. This lets the app create and manage
+        a <strong>Watch Telemetry Backups</strong> folder containing only the compressed SQLite backups
+        that the app itself uploads (keeping up to 7 daily and 4 weekly rolling snapshots).
+      </p>
+      <p>
+        Watch Telemetry cannot view, read, modify, or delete any other files in your Google Drive.
+        Authorization is handled directly by Google Play Services (<code>AuthorizationClient</code>) and you
+        can disconnect and revoke access at any time from the app's Device tab.
+      </p>
+    </section>
+
+    <section>
+      <h2>Support &amp; Privacy</h2>
+      <p>
+        Read the <a href="privacy.html">Privacy Policy</a> for full details on how Watch Telemetry handles local
+        device data and Google user data.
+      </p>
+      <p>
+        Support contact: <a href="mailto:thehalfbloodprince.github@gmail.com">thehalfbloodprince.github@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Watch Telemetry · <code>com.ramnik.watchtelemetry</code></p>
+    <p><a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
